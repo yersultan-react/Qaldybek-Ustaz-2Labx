@@ -3,7 +3,7 @@
 3:I[16244,["/harmonic-lab/_next/static/chunks/01czhtk4bdsuw.js","/harmonic-lab/_next/static/chunks/02qy-7lmn57yk.js"],"default"]
 6:I[9388,["/harmonic-lab/_next/static/chunks/01czhtk4bdsuw.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/harmonic-lab/_next/static/chunks/02qy-7lmn57yk.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"vVlCo0e2qk8r_iYO613J8"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/harmonic-lab/_next/static/chunks/02qy-7lmn57yk.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"OLj3RYXFcpplRxJRpQodM"}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
